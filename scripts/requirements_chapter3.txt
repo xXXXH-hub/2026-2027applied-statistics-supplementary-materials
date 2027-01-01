@@ -1,0 +1,6 @@
+# Python分析与图表；本次已使用本机现有库，无需为查看成果安装依赖。
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.10
+# 仅更新Word第三章时需要：
+python-docx>=1.1

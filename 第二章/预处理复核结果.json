@@ -1,0 +1,71 @@
+{
+  "input_sha256": "e83f4b329441a11be8dbb5cff0553c99241c16ffb16d3a9413a8599e37e7f247",
+  "records": 335,
+  "fields": 21,
+  "groups": [
+    {
+      "group": "新增",
+      "records": 125,
+      "area_mu": "11104"
+    },
+    {
+      "group": "结转",
+      "records": 210,
+      "area_mu": "22691.97"
+    }
+  ],
+  "townships": {
+    "余朋乡": 23,
+    "沙芜乡": 66,
+    "赖坊镇": 76,
+    "李家乡": 49,
+    "灵地镇": 30,
+    "田源乡": 15,
+    "嵩口镇": 63,
+    "长校镇": 13
+  },
+  "village_clusters": 52,
+  "duplicate_ids": 0,
+  "duplicate_composite_keys": 0,
+  "mandatory_missing": {
+    "record_id": 0,
+    "group": 0,
+    "is_new": 0,
+    "plot_area_mu": 0,
+    "township": 0,
+    "village": 0,
+    "cluster_id": 0,
+    "source_id": 0,
+    "source_pdf_page": 0
+  },
+  "invalid_groups": [],
+  "positive_areas": true,
+  "min_area_mu": "5",
+  "max_area_mu": "334",
+  "total_area_mu": "33795.97",
+  "official_total_mu": "33799",
+  "detail_minus_official_mu": "-3.03",
+  "raw_blank_counts": {
+    "carryover_area_mu_raw": 125,
+    "new_area_mu_raw": 210,
+    "felling_plan_mu_raw": 204,
+    "source_note": 334
+  },
+  "pdf_pages": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "source_crosscheck": "网页与PDF逐条对照由原prepare_data.py及数据工作簿“质量核对”记录；本脚本只复核现有CSV。"
+}
